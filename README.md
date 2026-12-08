@@ -3,9 +3,9 @@
 ---  
 
 [Левчук Софья](https://github.com/SofyaLev)   
-Суханова Мария  
-Мошкина Галина  
-Журавлёва Анна 
+[Суханова Мария](https://github.com/mariapurpur)  
+[Мошкина Галина](https://github.com/GalinaMoshkina)  
+[Журавлёва Анна](https://github.com/AnetteZh) 
 
 ---  
 ## DevOps ##
